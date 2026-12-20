@@ -1,7 +1,7 @@
 ########################################################
 # Cardiac Differentiation RNA-seq Analysis
 # Dataset: GSE116574
-# Author: Shameem Fathima
+# Author: Niranjana 
 ########################################################
 
 ############################
